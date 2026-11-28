@@ -1,30 +1,43 @@
-from machine import Pin, Timer
+from machine import Pin
 from ir_tx import Player
 import time
-# from ir_rx.acquire import test
 from sys import platform
-import machine
 
 from button_helper import Button
 
-print("Starting button test")
+import machine, neopixel, time
+pixel_pin = 16
+debug_pin = machine.Pin(26, machine.Pin.OUT, value=0)
+pixel = neopixel.NeoPixel(machine.Pin(pixel_pin), 1)
+print("IR Starting")
+
+class FanSpeed:
+    LOW = 0
+    MEDIUM = 1
+
+class Mode:
+    COOL = 0
+    HEAT = 1
+
+temp = 25
+fan = FanSpeed.LOW
+off = True
+mode = Mode.COOL
 
 btnOff = Button(13)
 btnTempUp = Button(12)
 btnTempDown = Button(11)
-btnFanLow = Button(10)
-btnFanMed = Button(9)
-btnCool = Button(8)
-btnHeat = Button(7)
+btnFanLow = Button(9)
+btnFanMed = Button(8)
+btnCool = Button(7)
+btnHeat = Button(6)
 
-# One RP2040 Zero can do both TX and RX on separate GPIOs.
-# Change these pins as needed for your hardware.
-# tx_pin = Pin(15, Pin.OUT, value=0)
+tx_pin = Pin(15, Pin.OUT, value=0)
 # rx_pin = Pin(14, Pin.IN)
 
-# player = Player(tx_pin, 38_000, False, 250)
+player = Player(tx_pin, 38_000, False, 250)
 
-electra_ac_code = [
+family_ac_off_code = [
     8988, 4462,  560, 1698,  554, 1674,  556, 584,  532, 606,  556, 584,  
     556, 584,  556, 1672,  554, 1674,  556, 1674,  556, 1672,  556, 1672,  
     554, 584,  532, 608,  556, 584,  556, 584,  556, 1674,  556, 584,  
@@ -45,42 +58,101 @@ electra_ac_code = [
     574, 1654,  574, 1654,  552, 610,  528
 ]
 
+ac_codes = {
+    (24, FanSpeed.LOW, Mode.COOL): [],
+    (24, FanSpeed.MEDIUM, Mode.COOL): [],
+    (25, FanSpeed.LOW, Mode.COOL): [],
+    (25, FanSpeed.MEDIUM, Mode.COOL): [],
+    (26, FanSpeed.LOW, Mode.COOL): [],
+    (26, FanSpeed.MEDIUM, Mode.COOL): [],
+    (25, FanSpeed.LOW, Mode.HEAT): [],
+    (25, FanSpeed.MEDIUM, Mode.HEAT): [],
+    (26, FanSpeed.LOW, Mode.HEAT): [],
+    (26, FanSpeed.MEDIUM, Mode.HEAT): [],
+    (27, FanSpeed.LOW, Mode.HEAT): [],
+    (27, FanSpeed.MEDIUM, Mode.HEAT): [],
+    (28, FanSpeed.LOW, Mode.HEAT): [],
+    (28, FanSpeed.MEDIUM, Mode.HEAT): [],
+}
+
 # def send_ir(_):
 #     player.play(electra_ac_code)
 #     print("Trasmission complete.")
+def set_debug_pin_high_for_seconds(seconds=5):
+    debug_pin.value(1)
+    # time.sleep(seconds)
+    # debug_pin.value(0)
 
-pressed = False
-def button_press(pin):
-    global pressed
-    pressed = True
-    if(pin == btnOff.pin):
+
+def handle_button_press():
+# def button_press(pin):
+    global temp
+    global fan
+    global off
+    global mode
+    off = False
+    on = False
+
+    if(btnOff.is_pressed()):
         print("Button off pressed")
-    elif(pin == btnTempUp.pin):
+        off = True
+        # player.play(family_ac_off_code)
+    elif(btnTempUp.is_pressed()):
         print("Button temp up pressed")
-    elif(pin == btnTempDown.pin):
+        temp += 1
+        on = True
+    elif(btnTempDown.is_pressed()):
         print("Button temp down pressed")
-    elif(pin == btnFanLow.pin):
+        temp -= 1
+        on = True
+    elif(btnFanLow.is_pressed()):
         print("Button fan low pressed")
-    elif(pin == btnFanMed.pin):
+        fan = FanSpeed.LOW
+        on = True
+    elif(btnFanMed.is_pressed()):
         print("Button fan medium pressed")
-    elif(pin == btnCool.pin):
+        fan = FanSpeed.MEDIUM
+        on = True
+    elif(btnCool.is_pressed()):
         print("Button cool pressed")
-    elif(pin == btnHeat.pin):
+        mode = Mode.COOL
+        on = True
+    elif(btnHeat.is_pressed()):
         print("Button heat pressed")
-    # send_ir(pin)
+        mode = Mode.HEAT
+        on = True
 
-btnOff.on_press(button_press)
-btnTempUp.on_press(button_press)
-btnTempDown.on_press(button_press)
-btnFanLow.on_press(button_press)
-btnFanMed.on_press(button_press)
-btnCool.on_press(button_press)
-btnHeat.on_press(button_press)
+    if(off == True):
+        set_debug_pin_high_for_seconds(5)
+        pixel[0] = (0,255,0)
+        pixel.write()
+        # time.sleep(0.1)
+        # pixel[0] = (0,0,0)
+        # pixel.write()
+        print("AC OFF")
+        player.play(family_ac_off_code)
+    elif(on == True):
+        print("AC ON")
+        print(f"Temp: {temp}, Fan: {fan}, Mode: {mode}")
+        code = ac_codes.get((temp, fan, mode))
+        if code is not None:
+            player.play(code)
+        else:
+            print("No code for this combination")
 
-print("Done")
+# btnOff.on_press(button_press)
+# btnTempUp.on_press(button_press)
+# btnTempDown.on_press(button_press)
+# btnFanLow.on_press(button_press)
+# btnFanMed.on_press(button_press)
+# btnCool.on_press(button_press)
+# btnHeat.on_press(button_press)
+
+r = 255
+print("Working...")
 while True:
-    if pressed:
-        print("Sending IR code...")
-        # player.play(electra_ac_code)
-        pressed = False
+    handle_button_press()
+    pixel[0] = (r,0,0)
+    r = 255 - r
+    pixel.write()
     time.sleep(1)

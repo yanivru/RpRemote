@@ -10,14 +10,17 @@ class Button:
         self.debounce_ms = debounce_ms
         self.last_time = 0
         self.callback = None
-        self.pin.irq(trigger=Pin.IRQ_FALLING, handler=self._irq)
+        # self.pin.irq(trigger=Pin.IRQ_FALLING, handler=self._irq)
 
-    def _irq(self, pin):
-        now = utime.ticks_ms()
-        if utime.ticks_diff(now, self.last_time) > self.debounce_ms:
-            self.last_time = now
-            if self.callback is not None:
-                self.callback(pin)
+    def is_pressed(self):
+        return self.pin.value() == 0
 
-    def on_press(self, callback):
-        self.callback = callback
+    # def _irq(self, pin):
+    #     now = utime.ticks_ms()
+    #     if utime.ticks_diff(now, self.last_time) > self.debounce_ms:
+    #         self.last_time = now
+    #         if self.callback is not None:
+    #             self.callback(pin)
+
+    # def on_press(self, callback):
+    #     self.callback = callback
