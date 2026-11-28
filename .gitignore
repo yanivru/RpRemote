@@ -1,1 +1,18 @@
 /micropython_ir-master
+# KiCad auto-generated backups & archives
+*-backups/
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Temporary lock & cache files
+~*.lck
+*.lck
+fp-info-cache
+
+# Generated outputs (optional: ignore unless tracking releases)
+*.net
+*.erc
+*.drc
+*.rpt
