@@ -1246,6 +1246,320 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:AO3401A"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3401A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "P-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3401A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3401A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V0"
 			(power global)
 			(pin_numbers
@@ -1514,6 +1828,12 @@
 		(uuid "1f0a254e-b650-4c13-aea3-13fc2e49efc1")
 	)
 	(junction
+		(at 118.11 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f44082a-4b4f-445c-8b40-8e1bea4d5ea1")
+	)
+	(junction
 		(at 121.92 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1524,6 +1844,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e1da95b-8d52-4212-9901-6d72b6cbb5c9")
+	)
+	(junction
+		(at 90.17 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5151c8e8-e902-4975-b99a-fb6c7d8117be")
+	)
+	(junction
+		(at 144.78 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "973be574-9b33-451d-ae9d-5a75b90ee795")
+	)
+	(junction
+		(at 118.11 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c48780f8-8dca-42b0-8b43-e3e3359681a8")
 	)
 	(junction
 		(at 110.49 129.54)
@@ -1559,6 +1897,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 176.53) (xy 144.78 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "126945a9-476e-4504-bde4-d11b2c661e32")
+	)
+	(wire
+		(pts
 			(xy 121.92 30.48) (xy 121.92 46.99)
 		)
 		(stroke
@@ -1569,7 +1917,17 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 158.75) (xy 147.32 158.75)
+			(xy 90.17 163.83) (xy 96.52 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16e3bb8e-a9a8-47f3-9f99-e797961ffcc3")
+	)
+	(wire
+		(pts
+			(xy 143.51 158.75) (xy 144.78 158.75)
 		)
 		(stroke
 			(width 0)
@@ -1586,6 +1944,16 @@
 			(type default)
 		)
 		(uuid "1b4fa8eb-0de1-4712-b233-06dca5f8a1f5")
+	)
+	(wire
+		(pts
+			(xy 90.17 163.83) (xy 39.37 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "246a17e5-b0f6-48ae-9fe5-2cd52cc32278")
 	)
 	(wire
 		(pts
@@ -1616,6 +1984,16 @@
 			(type default)
 		)
 		(uuid "30fe8094-8c94-467d-8424-cb5ed019894c")
+	)
+	(wire
+		(pts
+			(xy 39.37 163.83) (xy 39.37 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38f182eb-d754-42fa-a1e6-4d7296cebf2d")
 	)
 	(wire
 		(pts
@@ -1669,6 +2047,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 158.75) (xy 147.32 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "582c873c-164b-4677-b09a-96f95d992881")
+	)
+	(wire
+		(pts
 			(xy 66.04 85.09) (xy 66.04 100.33)
 		)
 		(stroke
@@ -1676,6 +2064,16 @@
 			(type default)
 		)
 		(uuid "5e6fec1c-f76e-438b-ad3a-4f26f4354052")
+	)
+	(wire
+		(pts
+			(xy 90.17 168.91) (xy 90.17 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614abe90-8120-4eb9-a9fa-e39630ac6094")
 	)
 	(wire
 		(pts
@@ -1696,6 +2094,16 @@
 			(type default)
 		)
 		(uuid "6bdc7952-9e10-44cd-a22d-660c8aa56ff2")
+	)
+	(wire
+		(pts
+			(xy 118.11 149.86) (xy 132.08 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73d461d4-2595-4b3a-ae1d-5583e7661528")
 	)
 	(wire
 		(pts
@@ -1739,6 +2147,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 72.39) (xy 55.88 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82259597-f002-4d13-ae0e-2b2fa6c84098")
+	)
+	(wire
+		(pts
 			(xy 55.88 80.01) (xy 54.61 80.01)
 		)
 		(stroke
@@ -1746,6 +2164,16 @@
 			(type default)
 		)
 		(uuid "826f89eb-5d82-499e-992b-1312025c1702")
+	)
+	(wire
+		(pts
+			(xy 90.17 176.53) (xy 118.11 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87009edc-97a5-4615-a1b9-5f818277a1d2")
 	)
 	(wire
 		(pts
@@ -1776,6 +2204,16 @@
 			(type default)
 		)
 		(uuid "a3cd100d-ee5a-41c7-b49a-e2257fd84c47")
+	)
+	(wire
+		(pts
+			(xy 118.11 149.86) (xy 118.11 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48c2f3f-9553-4968-9e74-fe1d36563b6b")
 	)
 	(wire
 		(pts
@@ -1859,13 +2297,23 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 149.86) (xy 132.08 149.86)
+			(xy 110.49 149.86) (xy 118.11 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e2b48452-f1f0-4e4d-845a-b892e85da044")
+	)
+	(wire
+		(pts
+			(xy 118.11 168.91) (xy 118.11 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e75edc63-215f-4db8-a0a9-2e0b2d696342")
 	)
 	(wire
 		(pts
@@ -1879,6 +2327,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 163.83) (xy 110.49 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5cca027-3151-4d2b-8d2c-d5d9ad5a9fa7")
+	)
+	(wire
+		(pts
 			(xy 144.78 149.86) (xy 144.78 81.28)
 		)
 		(stroke
@@ -1886,6 +2344,16 @@
 			(type default)
 		)
 		(uuid "f9d0170c-e41d-47df-9554-e26c73da5104")
+	)
+	(wire
+		(pts
+			(xy 118.11 176.53) (xy 144.78 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff63a3d5-c3dd-48ed-848d-2058b4927d06")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -1921,7 +2389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 143.002 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -2001,7 +2469,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:Push_E-Switch_KS01Q01"
 			(at 105.41 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2271,7 +2739,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D5.0mm"
 			(at 144.78 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2331,6 +2799,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 100.33 163.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e40de72-651a-4acc-a5d7-435f359beb7b")
+		(property "Reference" "R4"
+			(at 100.33 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 100.33 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 100.33 162.052 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 100.33 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3c5fb469-3669-407e-bff4-1941e886727b")
+		)
+		(pin "1"
+			(uuid "efbdf649-ec41-45f3-8df1-d880263f8681")
+		)
+		(instances
+			(project "Schematics"
+				(path "/cc0b0c27-91d2-4a84-a0fd-557d9f229be3"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 138.43 158.75 0)
 		(unit 1)
@@ -2362,7 +2910,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:Push_E-Switch_KS01Q01"
 			(at 138.43 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -2442,7 +2990,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:Push_E-Switch_KS01Q01"
 			(at 127 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2491,6 +3039,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:AO3401A")
+		(at 115.57 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8780598-fd9a-49cb-b11f-03fa6fd698d5")
+		(property "Reference" "Q2"
+			(at 121.92 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 121.92 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 120.65 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+			(at 120.65 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+			(at 115.57 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "748a42dc-a536-4e82-8de6-9b099e319623")
+		)
+		(pin "2"
+			(uuid "f1adfcd1-c9a7-4a5f-bb9b-2d33c7a8fe4f")
+		)
+		(pin "1"
+			(uuid "05e7f03f-be39-4520-8c6e-9f2a66c0ca94")
+		)
+		(instances
+			(project "Schematics"
+				(path "/cc0b0c27-91d2-4a84-a0fd-557d9f229be3"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "External:rp2040-zero")
 		(at 68.58 68.58 0)
 		(unit 1)
@@ -2522,7 +3158,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "External:rp2040-zero-tht"
 			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2628,6 +3264,88 @@
 			(project "Schematics"
 				(path "/cc0b0c27-91d2-4a84-a0fd-557d9f229be3"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 90.17 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ebc16bb9-5ae3-4f77-8286-55ef4a74c487")
+		(property "Reference" "R3"
+			(at 92.71 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100K"
+			(at 92.71 173.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
+			(at 88.392 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 90.17 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "934b92a2-81a8-4680-95e6-dfae9a75d954")
+		)
+		(pin "1"
+			(uuid "311fff76-facb-4136-98c3-6d986b99ff40")
+		)
+		(instances
+			(project "Schematics"
+				(path "/cc0b0c27-91d2-4a84-a0fd-557d9f229be3"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -2743,7 +3461,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 118.11 74.422 90)
 			(hide yes)
 			(show_name no)
